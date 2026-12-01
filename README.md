@@ -49,4 +49,10 @@ Contributions are welcome. To contribute:
 
 This project is open-sourced under the Apache 2.0 License. See the LICENSE file for more details (you will need to include this file in your repository).
 
+---
 
+## About AI Anytime
+
+This project is by [AI Anytime](https://aianytime.net). Tutorials are on [YouTube](https://www.youtube.com/@AIAnytime).
+
+Related reading: [Is RAG still relevant?](https://aianytime.net/blog/rag-is-not-dead)
